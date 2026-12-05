@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>盐城黑客松 · 数据看板</title>
+<style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:#132d25;background:#edf3ed;font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0}
+main{max-width:1160px;margin:auto;padding:36px 36px 44px}
+.hero{isolation:isolate;position:relative;overflow:hidden;background:#0d3026;color:#fff;border-radius:26px;padding:34px 42px 44px;min-height:236px}
+.hero:after{content:"";z-index:-1;position:absolute;width:490px;height:490px;right:-110px;top:-118px;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 22px,#b8df9d30 23px 24px,transparent 25px 38px);mask-image:linear-gradient(90deg,transparent,#000 58%)}
+.eyebrow{display:flex;gap:12px;align-items:center;color:#d2f0ba;font-size:13px;font-weight:600;letter-spacing:.09em;margin:0 0 28px}
+.eyebrow:before{content:"";background:#bceb91;width:9px;height:9px;border-radius:50%}
+h1{font-size:clamp(34px,5vw,57px);line-height:1.13;letter-spacing:-.055em;margin:0 0 18px}
+.period{font-size:15px;color:#d5e7db;margin:0;font-variant-numeric:tabular-nums}
+.metrics{margin:16px 0 32px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.metric,.panel{border:1px solid #d9e4da;background:#fff;border-radius:20px;min-width:0}
+.metric{margin:0;padding:20px 24px}
+.metric dt{color:#37594a;font-size:14px;font-weight:650}
+.metric dd{margin:6px 0}
+.metric .value{font-size:clamp(37px,5vw,53px);font-weight:760;letter-spacing:-.065em;line-height:1.05;font-variant-numeric:tabular-nums}
+.metric small{font-weight:550;font-size:15px;letter-spacing:0}
+.metric .hint{font-size:12px;color:#526a60;margin-bottom:0}
+.metric.accent{background:#ddf3cb;border-color:#cfe7bb}
+h2{font-size:23px;margin:0 0 13px;letter-spacing:-.025em}
+.panels{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.panel{padding:23px 24px}
+h3{font-size:18px;margin:0 0 4px}
+.subtitle{font-size:12px;color:#526a60;margin:0}
+.bars{padding:0;margin:23px 0 0;list-style:none;display:grid;gap:15px;font-variant-numeric:tabular-nums}
+.bars li{display:grid;grid-template-columns:3.2em 1fr 3.6em;align-items:center;gap:9px;font-size:14px}
+.bars strong{text-align:right}
+.bars small{color:#526a60;font-weight:500;font-size:11px}
+.track{display:block;border-radius:4px;background:#edf2ed;height:13px;overflow:hidden}
+.track span{display:block;border-radius:4px;background:#317556;height:100%}
+.submission .track span{background:#76a24c}
+footer{border-top:1px solid #cfddd1;margin-top:23px;padding:16px 1px 0;color:#405f51;font-size:12px;line-height:1.65}
+footer h2{font-size:14px;margin:0 0 5px}
+footer p{margin:0 0 4px}
+@media(max-width:600px){
+ main{padding:14px 14px 26px}
+ .hero{padding:23px 21px 27px;min-height:0}
+ .eyebrow{margin-bottom:19px}
+ .metrics{gap:6px;margin:10px 0 24px}
+ .metric{padding:12px 8px;border-radius:12px}
+ .metric dt{font-size:12px}
+ .metric .value{font-size:30px}
+ .metric small{font-size:10px}
+ .metric .hint{font-size:10px}
+ .panels{grid-template-columns:1fr;gap:10px}
+ .panel{padding:17px 19px}
+}
+@page{size:A4 landscape;margin:11mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html{background:#fff}
+ main{padding:0;max-width:none}
+ .hero{min-height:0;padding:22px 30px 25px}
+ .eyebrow{margin-bottom:13px}
+ h1{font-size:43px;margin-bottom:12px}
+ .metrics{margin:12px 0 19px}
+ .metric{padding:14px 18px}
+ .metric .value{font-size:41px}
+ .panel{padding:15px 18px}
+ .bars{margin-top:16px;gap:10px}
+ footer{padding-top:10px;margin-top:16px}
+ .hero,.metrics,.panel,footer{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <p class="eyebrow">报名与作品提交</p>
+    <h1>盐城黑客松数据看板</h1>
+    <p class="period">2026.12.03 — 12.04 · 数据快照</p>
+  </header>
+  <section class="metrics" aria-label="核心指标">
+    <dl class="metric">
+      <dt>报名人数</dt>
+      <dd class="value">103 <small>人</small></dd>
+      <dd class="hint">按报名用户去重</dd>
+    </dl>
+    <dl class="metric">
+      <dt>已提交作品</dt>
+      <dd class="value">4 <small>件</small></dd>
+      <dd class="hint">按作品记录计数</dd>
+    </dl>
+    <dl class="metric accent">
+      <dt>快照提交率</dt>
+      <dd class="value">3.9%</dd>
+      <dd class="hint">4 位匹配作者 ÷ 103 位报名者</dd>
+    </dl>
+  </section>
+  <section aria-labelledby="daily">
+    <h2 id="daily">每日报名与提交</h2>
+    <div class="panels">
+      <section class="panel" aria-labelledby="reg">
+        <h3 id="reg">新增报名人数</h3>
+        <p class="subtitle">图表刻度 0–70 人</p>
+        <ul class="bars registration"><li><time datetime="2026-12-03">12.03</time><span class="track" aria-hidden="true"><span style="width:91.429%"></span></span><strong>64<small> 人</small></strong></li><li><time datetime="2026-12-04">12.04</time><span class="track" aria-hidden="true"><span style="width:55.714%"></span></span><strong>39<small> 人</small></strong></li></ul>
+      </section>
+      <section class="panel" aria-labelledby="sub">
+        <h3 id="sub">新增作品数</h3>
+        <p class="subtitle">图表刻度 0–4 件</p>
+        <ul class="bars submission"><li><time datetime="2026-12-03">12.03</time><span class="track" aria-hidden="true"><span style="width:50.000%"></span></span><strong>2<small> 件</small></strong></li><li><time datetime="2026-12-04">12.04</time><span class="track" aria-hidden="true"><span style="width:50.000%"></span></span><strong>2<small> 件</small></strong></li></ul>
+      </section>
+    </div>
+  </section>
+  <footer>
+    <h2>数据口径</h2>
+    <p>来源为活动报名表与作品提交表。按原表记录时间汇总，报名记录覆盖 12.03 11:24 至 12.04 14:34，作品记录覆盖 12.03 22:51 至 12.04 10:15。</p>
+    <p>提交率按作者账号与报名账号匹配后去重计算。时间范围为各表最早至最晚记录，指标以这两份数据快照为准。</p>
+  </footer>
+<p id="sync-status" role="status" style="color:#405f51;font-size:13px"></p>
+</main>
+<script src="dashboard.js" defer></script>
+</body>
+</html>
