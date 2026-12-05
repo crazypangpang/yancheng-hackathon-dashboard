@@ -1,0 +1,16 @@
+{
+  "matched": 4,
+  "rows": [
+    {
+      "date": "2026-12-03",
+      "registrations": 64,
+      "submissions": 2
+    },
+    {
+      "date": "2026-12-04",
+      "registrations": 39,
+      "submissions": 2
+    }
+  ],
+  "updatedAt": null
+}
