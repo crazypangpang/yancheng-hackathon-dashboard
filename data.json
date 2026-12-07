@@ -1,5 +1,5 @@
 {
-  "matched": 12,
+  "matched": 19,
   "rows": [
     {
       "date": "2026-12-03",
@@ -13,9 +13,19 @@
     },
     {
       "date": "2026-12-05",
-      "registrations": 20,
+      "registrations": 26,
       "submissions": 8
+    },
+    {
+      "date": "2026-12-06",
+      "registrations": 17,
+      "submissions": 4
+    },
+    {
+      "date": "2026-12-07",
+      "registrations": 3,
+      "submissions": 3
     }
   ],
-  "updatedAt": "2026-12-05T19:32:03+08:00"
+  "updatedAt": "2026-12-07T12:02:14+08:00"
 }
