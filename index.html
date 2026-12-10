@@ -30,12 +30,15 @@ h2{font-size:23px;margin:0 0 13px;letter-spacing:-.025em}
 h3{font-size:18px;margin:0 0 4px}
 .subtitle{font-size:12px;color:#526a60;margin:0}
 .bars{padding:0;margin:23px 0 0;list-style:none;display:grid;gap:15px;font-variant-numeric:tabular-nums}
-.bars li{display:grid;grid-template-columns:3.2em 1fr 3.6em;align-items:center;gap:9px;font-size:14px}
+.bars li{display:grid;grid-template-columns:3.2em minmax(12px, 1fr) minmax(3.6em, max-content);align-items:center;gap:9px;font-size:14px}
 .bars strong{text-align:right}
 .bars small{color:#526a60;font-weight:500;font-size:11px}
 .track{display:block;border-radius:4px;background:#edf2ed;height:13px;overflow:hidden}
 .track span{display:block;border-radius:4px;background:#317556;height:100%}
 .submission .track span{background:#76a24c}
+.invitation{margin-top:30px}
+.invitation .metrics{margin-bottom:14px}
+.invitation .track span{background:#2b776d}
 footer{border-top:1px solid #cfddd1;margin-top:23px;padding:16px 1px 0;color:#405f51;font-size:12px;line-height:1.65}
 footer h2{font-size:14px;margin:0 0 5px}
 footer p{margin:0 0 4px}
@@ -75,23 +78,23 @@ footer p{margin:0 0 4px}
   <header class="hero">
     <p class="eyebrow">报名与作品提交</p>
     <h1>盐城黑客松数据看板</h1>
-    <p class="period">2026.12.03 — 12.04 · 数据快照</p>
+    <p class="period">2026.12.03 — 2026.12.10 · 最近发布 2026年12月11日 00:07（北京时间）</p>
   </header>
   <section class="metrics" aria-label="核心指标">
     <dl class="metric">
       <dt>报名人数</dt>
-      <dd class="value">103 <small>人</small></dd>
+      <dd class="value">316 <small>人</small></dd>
       <dd class="hint">按报名用户去重</dd>
     </dl>
     <dl class="metric">
       <dt>已提交作品</dt>
-      <dd class="value">4 <small>件</small></dd>
+      <dd class="value">27 <small>件</small></dd>
       <dd class="hint">按作品记录计数</dd>
     </dl>
     <dl class="metric accent">
       <dt>快照提交率</dt>
-      <dd class="value">3.9%</dd>
-      <dd class="hint">4 位匹配作者 ÷ 103 位报名者</dd>
+      <dd class="value">8.5%</dd>
+      <dd class="hint">27 位匹配作者 ÷ 316 位报名者</dd>
     </dl>
   </section>
   <section aria-labelledby="daily">
@@ -100,21 +103,34 @@ footer p{margin:0 0 4px}
       <section class="panel" aria-labelledby="reg">
         <h3 id="reg">新增报名人数</h3>
         <p class="subtitle">图表刻度 0–70 人</p>
-        <ul class="bars registration"><li><time datetime="2026-12-03">12.03</time><span class="track" aria-hidden="true"><span style="width:91.429%"></span></span><strong>64<small> 人</small></strong></li><li><time datetime="2026-12-04">12.04</time><span class="track" aria-hidden="true"><span style="width:55.714%"></span></span><strong>39<small> 人</small></strong></li></ul>
+        <ul class="bars registration"><li><time datetime="2026-12-03">12.03</time><span class="track" aria-hidden="true"><span style="width:91.42857142857143%"></span></span><strong>64<small> 人</small></strong></li><li><time datetime="2026-12-04">12.04</time><span class="track" aria-hidden="true"><span style="width:81.42857142857143%"></span></span><strong>57<small> 人</small></strong></li><li><time datetime="2026-12-05">12.05</time><span class="track" aria-hidden="true"><span style="width:37.142857142857146%"></span></span><strong>26<small> 人</small></strong></li><li><time datetime="2026-12-06">12.06</time><span class="track" aria-hidden="true"><span style="width:24.285714285714285%"></span></span><strong>17<small> 人</small></strong></li><li><time datetime="2026-12-07">12.07</time><span class="track" aria-hidden="true"><span style="width:30%"></span></span><strong>21<small> 人</small></strong></li><li><time datetime="2026-12-08">12.08</time><span class="track" aria-hidden="true"><span style="width:65.71428571428571%"></span></span><strong>46<small> 人</small></strong></li><li><time datetime="2026-12-09">12.09</time><span class="track" aria-hidden="true"><span style="width:55.714285714285715%"></span></span><strong>39<small> 人</small></strong></li><li><time datetime="2026-12-10">12.10</time><span class="track" aria-hidden="true"><span style="width:65.71428571428571%"></span></span><strong>46<small> 人</small></strong></li></ul>
       </section>
       <section class="panel" aria-labelledby="sub">
         <h3 id="sub">新增作品数</h3>
-        <p class="subtitle">图表刻度 0–4 件</p>
-        <ul class="bars submission"><li><time datetime="2026-12-03">12.03</time><span class="track" aria-hidden="true"><span style="width:50.000%"></span></span><strong>2<small> 件</small></strong></li><li><time datetime="2026-12-04">12.04</time><span class="track" aria-hidden="true"><span style="width:50.000%"></span></span><strong>2<small> 件</small></strong></li></ul>
+        <p class="subtitle">图表刻度 0–8 件</p>
+        <ul class="bars submission"><li><time datetime="2026-12-03">12.03</time><span class="track" aria-hidden="true"><span style="width:25%"></span></span><strong>2<small> 件</small></strong></li><li><time datetime="2026-12-04">12.04</time><span class="track" aria-hidden="true"><span style="width:25%"></span></span><strong>2<small> 件</small></strong></li><li><time datetime="2026-12-05">12.05</time><span class="track" aria-hidden="true"><span style="width:100%"></span></span><strong>8<small> 件</small></strong></li><li><time datetime="2026-12-06">12.06</time><span class="track" aria-hidden="true"><span style="width:50%"></span></span><strong>4<small> 件</small></strong></li><li><time datetime="2026-12-07">12.07</time><span class="track" aria-hidden="true"><span style="width:37.5%"></span></span><strong>3<small> 件</small></strong></li><li><time datetime="2026-12-08">12.08</time><span class="track" aria-hidden="true"><span style="width:12.5%"></span></span><strong>1<small> 件</small></strong></li><li><time datetime="2026-12-09">12.09</time><span class="track" aria-hidden="true"><span style="width:25%"></span></span><strong>2<small> 件</small></strong></li><li><time datetime="2026-12-10">12.10</time><span class="track" aria-hidden="true"><span style="width:62.5%"></span></span><strong>5<small> 件</small></strong></li></ul>
       </section>
     </div>
   </section>
+  <section class="invitation" aria-labelledby="invitation-title">
+    <h2 id="invitation-title">邀请拉新</h2>
+    <div class="metrics">
+      <dl class="metric"><dt>受邀报名</dt><dd class="value">127 <small>人</small></dd><dd class="hint">占累计报名 40.2%</dd></dl>
+      <dl class="metric"><dt>有效邀请人</dt><dd class="value">26 <small>人</small></dd><dd class="hint">至少带来 1 位受邀者</dd></dl>
+      <dl class="metric"><dt>累计奖励积分</dt><dd class="value">2,540 <small>分</small></dd><dd class="hint">按邀请奖励记录汇总</dd></dl>
+    </div>
+    <section class="panel" aria-labelledby="invitation-daily">
+      <h3 id="invitation-daily">每日新增受邀人数</h3>
+      <p class="subtitle">按受邀者加入日期汇总，图表刻度 0–40 人</p>
+      <ul class="bars invitees"><li><time datetime="2026-12-03">12.03</time><span class="track" aria-hidden="true"><span style="width:80%"></span></span><strong>32<small> 人</small></strong></li><li><time datetime="2026-12-04">12.04</time><span class="track" aria-hidden="true"><span style="width:57.5%"></span></span><strong>23<small> 人</small></strong></li><li><time datetime="2026-12-05">12.05</time><span class="track" aria-hidden="true"><span style="width:57.5%"></span></span><strong>23<small> 人</small></strong></li><li><time datetime="2026-12-06">12.06</time><span class="track" aria-hidden="true"><span style="width:7.5%"></span></span><strong>3<small> 人</small></strong></li><li><time datetime="2026-12-07">12.07</time><span class="track" aria-hidden="true"><span style="width:25%"></span></span><strong>10<small> 人</small></strong></li><li><time datetime="2026-12-08">12.08</time><span class="track" aria-hidden="true"><span style="width:7.5%"></span></span><strong>3<small> 人</small></strong></li><li><time datetime="2026-12-09">12.09</time><span class="track" aria-hidden="true"><span style="width:50%"></span></span><strong>20<small> 人</small></strong></li><li><time datetime="2026-12-10">12.10</time><span class="track" aria-hidden="true"><span style="width:32.5%"></span></span><strong>13<small> 人</small></strong></li></ul>
+    </section>
+  </section>
   <footer>
     <h2>数据口径</h2>
-    <p>来源为活动报名表与作品提交表。按原表记录时间汇总，报名记录覆盖 12.03 11:24 至 12.04 14:34，作品记录覆盖 12.03 22:51 至 12.04 10:15。</p>
-    <p>提交率按作者账号与报名账号匹配后去重计算。时间范围为各表最早至最晚记录，指标以这两份数据快照为准。</p>
+    <p>来源为活动报名表与作品提交表。按活动记录日期汇总，报名和作品数量按日展示。</p>
+    <p>提交率按作者账号与报名账号匹配后去重计算。顶部指标覆盖页面所示的整个统计期间。</p>
   </footer>
-<p id="sync-status" role="status" style="color:#405f51;font-size:13px"></p>
+<p id="sync-status" role="status"></p>
 </main>
 <script src="dashboard.js" defer></script>
 </body>
