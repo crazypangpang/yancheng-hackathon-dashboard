@@ -1,5 +1,5 @@
 {
-  "matched": 27,
+  "matched": 44,
   "rows": [
     {
       "date": "2026-12-03",
@@ -40,12 +40,42 @@
       "date": "2026-12-10",
       "registrations": 46,
       "submissions": 5
+    },
+    {
+      "date": "2026-12-11",
+      "registrations": 27,
+      "submissions": 1
+    },
+    {
+      "date": "2026-12-12",
+      "registrations": 35,
+      "submissions": 2
+    },
+    {
+      "date": "2026-12-13",
+      "registrations": 19,
+      "submissions": 0
+    },
+    {
+      "date": "2026-12-14",
+      "registrations": 38,
+      "submissions": 7
+    },
+    {
+      "date": "2026-12-15",
+      "registrations": 24,
+      "submissions": 6
+    },
+    {
+      "date": "2026-12-16",
+      "registrations": 2,
+      "submissions": 1
     }
   ],
-  "updatedAt": "2026-12-11T00:07:59+08:00",
+  "updatedAt": "2026-12-16T08:27:14+08:00",
   "invitations": {
-    "activeInviters": 26,
-    "rewardPoints": 2540,
+    "activeInviters": 33,
+    "rewardPoints": 3280,
     "rows": [
       {
         "date": "2026-12-03",
@@ -78,6 +108,26 @@
       {
         "date": "2026-12-10",
         "invitees": 13
+      },
+      {
+        "date": "2026-12-11",
+        "invitees": 4
+      },
+      {
+        "date": "2026-12-12",
+        "invitees": 17
+      },
+      {
+        "date": "2026-12-13",
+        "invitees": 7
+      },
+      {
+        "date": "2026-12-14",
+        "invitees": 6
+      },
+      {
+        "date": "2026-12-15",
+        "invitees": 3
       }
     ]
   }
