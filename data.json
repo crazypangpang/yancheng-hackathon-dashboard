@@ -1,5 +1,5 @@
 {
-  "matched": 131,
+  "matched": 145,
   "rows": [
     {
       "date": "2026-12-03",
@@ -128,14 +128,24 @@
     },
     {
       "date": "2026-12-28",
-      "registrations": 39,
+      "registrations": 48,
       "submissions": 8
+    },
+    {
+      "date": "2026-12-29",
+      "registrations": 48,
+      "submissions": 11
+    },
+    {
+      "date": "2026-12-30",
+      "registrations": 3,
+      "submissions": 3
     }
   ],
-  "updatedAt": "2026-12-28T21:54:50+08:00",
+  "updatedAt": "2026-12-30T09:46:40+08:00",
   "invitations": {
-    "activeInviters": 47,
-    "rewardPoints": 4840,
+    "activeInviters": 48,
+    "rewardPoints": 4860,
     "rows": [
       {
         "date": "2026-12-03",
@@ -240,8 +250,12 @@
       {
         "date": "2026-12-28",
         "invitees": 2
+      },
+      {
+        "date": "2026-12-29",
+        "invitees": 1
       }
     ]
   },
-  "drafts": 65
+  "drafts": 80
 }
